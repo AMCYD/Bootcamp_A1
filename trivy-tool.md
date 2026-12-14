@@ -1,4 +1,4 @@
-                                                                                                                              
+ # Trivy                                                                                                                             
 ┌──(kali㉿kali)-[~]
 └─$ trivy image --timeout 15m --offline-scan nginx:1.19.6
                                                                                                                                   
